@@ -1,7 +1,7 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.4",
-    "url":  "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.4.apk",
-    "notes":  "Переход на новый сервер: вход по профилям, пароли машин. Проверьте подключение.",
-    "releasedAt":  "2026-12-24 20:47:29"
+  "versionCode": 4,
+  "versionName": "1.4",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.4.apk",
+  "notes": "Новая версия, полностью все переработано! Добавлены профили водителей.",
+  "releasedAt": "2026-12-24 15:50:10"
 }
