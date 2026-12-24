@@ -1,7 +1,7 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.5",
-    "url":  "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.5.apk",
-    "notes":  "Сканы уходят с сессией профиля. Журнал читается с сессией.",
-    "releasedAt":  "2026-12-24 21:12:57"
+  "versionCode": 5,
+  "versionName": "1.5",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.5.apk",
+  "notes": "Переход на новый сервер: вход по профилям, пароли машин. Проверьте подключение.",
+  "releasedAt": "2026-12-24 16:14:23"
 }
