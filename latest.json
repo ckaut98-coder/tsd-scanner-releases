@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.6.apk",
-  "notes": "Задачи водителя: отдельный лист с вкладками «Мне» и «Всем», активные сверху по времени создания, старые отдельной секцией. В кабинете водителя появились кнопка задач и настройки. Выбор водителя из списка при постановке задачи.",
-  "releasedAt": "2026-12-26 15:53:59"
+  "versionCode": 10,
+  "versionName": "1.7",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.7.apk",
+  "notes": "Автодосылка: недоотправленные сканы уходят сами при возврате сети, после нового скана и при холодном старте. Защита от дублей по client_id+barcode.",
+  "releasedAt": "2026-12-26 18:15:00"
 }
