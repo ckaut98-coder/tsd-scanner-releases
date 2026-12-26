@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
+  "versionCode": 8,
   "versionName": "1.7",
   "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.7.apk",
-  "notes": "Автодосылка: недоотправленные сканы уходят сами при возврате сети, после нового скана и при холодном старте. Защита от дублей по client_id+barcode.",
-  "releasedAt": "2026-12-26 18:15:00"
+  "notes": "Исправление багов",
+  "releasedAt": "2026-12-26 13:26:54"
 }
