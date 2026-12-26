@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.7.apk",
-  "notes": "Исправление багов",
-  "releasedAt": "2026-12-26 13:26:54"
+  "versionCode": 11,
+  "versionName": "1.8",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.8.apk",
+  "notes": "Свой кэш у каждого профиля с обновлением по времени и по кнопке, подгрузка данных пачкой при входе, водитель в смене в списке машин сотрудника, кнопка «Взять себе» у общей задачи, исправлено отображение сканов.",
+  "releasedAt": "2026-12-26 20:21:21"
 }
