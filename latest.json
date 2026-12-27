@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
+  "versionCode": 12,
   "versionName": "1.9",
   "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.9.apk",
-  "notes": "Водна 1.9 (code 13): фикс кнопки «Задачи» по точечному праву, раздел «Администратор» в клиенте с правкой баланса и очисткой машины.",
-  "releasedAt": "2026-12-27 15:43:21"
+  "notes": "Исправление багов",
+  "releasedAt": "2026-12-27 18:07:51"
 }
