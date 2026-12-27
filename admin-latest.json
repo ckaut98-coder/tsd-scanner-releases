@@ -1,8 +1,0 @@
-{
-  "versionName": "1.0.0",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/TSD-Admin-1.0.0-portable.exe",
-  "sha256": "8EB71D30E180923DF04285CB350A407A79835C4213B06E197E0D589E50861561",
-  "sizeBytes": 71247754,
-  "notes": "Права доступа: матрица групп и точечные права сотрудника. Кнопка проверки токена с разбором причины отказа. Настройка токена в «Настройках». Запуск не зависит от ELECTRON_RUN_AS_NODE.",
-  "releasedAt": "2026-12-27 18:59:59"
-}
