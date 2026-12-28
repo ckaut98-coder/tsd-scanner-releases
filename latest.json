@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.11",
-    "url":  "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.11.apk",
-    "notes":  "Сдача товаров по выбранному количеству; действия для «Не сдал» и комментарии в истории",
-    "releasedAt":  "2026-12-28 10:41:36"
+  "versionCode": 17,
+  "versionName": "1.12",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.12.apk",
+  "notes": "Обновлённый интерфейс v3; пустой баланс машины исправлен; экран меню машины прокручивается, лишняя нижняя панель убрана.",
+  "releasedAt": "2026-12-28 15:23:00"
 }
