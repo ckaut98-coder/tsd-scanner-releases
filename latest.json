@@ -1,7 +1,7 @@
-﻿{
-    "versionCode":  15,
-    "versionName":  "1.10",
-    "apkUrl":  "https://github.com/ckaut98/tsd-scanner-releases/releases/download/latest/app-1.10.apk",
-    "notes":  "Сдача баланса магазину, выбор позиций и комментарий",
-    "minSupportedVersionCode":  1
+{
+  "versionCode": 14,
+  "versionName": "1.10",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.10.apk",
+  "notes": "Исправление багов",
+  "releasedAt": "2026-12-28 03:54:33"
 }
