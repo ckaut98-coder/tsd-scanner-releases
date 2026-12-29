@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "1.23",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.23.apk",
-  "notes": "Исправлен переключатель регистрации (мгновенное обновление кэша) и отображение прав профиля; добавлено удаление профиля с подтверждением; подключён личный приоритет (rank_override) и реальный sessionProfileId; добавлены права can_view_all_profiles и can_create_employee_any_point; привязаны can_assign_directors и can_create_driver_profiles; убран лишний экран «Права и роли».",
-  "releasedAt": "2026-12-29 20:17:50"
+  "versionCode": 29,
+  "versionName": "1.24",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.24.apk",
+  "notes": "Статус задачи «Открыта» ставится только при открытии водителем (у общих задач — после прочтения всеми активными водителями), у сотрудников кликабельный статус со списком открывших; выбор исполнителя личной задачи ограничен активными водителями; добавлен выбор даты и времени срока с исправленным учётом UTC; отрывная часть листа печати закреплена как компактный колонтитул внизу A4; в отчёте отображается и ищется номер партии.",
+  "releasedAt": "2026-12-29 22:41:15"
 }
