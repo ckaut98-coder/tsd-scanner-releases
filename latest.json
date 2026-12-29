@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "1.22",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.22.apk",
-  "notes": "В самом низу экрана «Настройки» добавлен чистый офлайн QR-код для прямой загрузки актуального APK с GitHub (без лишних кнопок и подписей).",
-  "releasedAt": "2026-12-29 18:51:00"
+  "versionCode": 28,
+  "versionName": "1.23",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.23.apk",
+  "notes": "Исправлен переключатель регистрации (мгновенное обновление кэша) и отображение прав профиля; добавлено удаление профиля с подтверждением; подключён личный приоритет (rank_override) и реальный sessionProfileId; добавлены права can_view_all_profiles и can_create_employee_any_point; привязаны can_assign_directors и can_create_driver_profiles; убран лишний экран «Права и роли».",
+  "releasedAt": "2026-12-29 20:17:50"
 }
