@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "1.26",
-  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.26.apk",
-  "notes": "Завершённые, отклонённые и истёкшие по сроку задачи больше не учитываются в бейдже уведомлений и счётчике «не открыто» — горят только актуальные задачи.",
-  "releasedAt": "2026-12-30 13:02:34"
+  "versionCode": 32,
+  "versionName": "1.27",
+  "url": "https://raw.githubusercontent.com/ckaut98-coder/tsd-scanner-releases/main/app-1.27.apk",
+  "notes": "Кнопка «Закрыть день» в админке теперь показывает статус и сразу обновляет вкладку «Не сдал» и остатки машин (на сервере 2026-12-30-not-submitted3 переносит живые остатки vehicleStock в «Не сдал» за водителя смены и обнуляет машину).",
+  "releasedAt": "2026-12-30 13:27:32"
 }
